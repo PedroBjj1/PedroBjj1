@@ -1,10 +1,10 @@
-# Pedro 👋
+# PDR 👋
 
-Construindo soluções com IA.
+Construindo soluções.
 
-- 🤖 Foco em automação e ferramentas com inteligência artificial
-- 🛠️ Projetos em construção — em breve por aqui
-- 📍 Araruama, RJ
+- 🤖 Automação e ferramentas IA
+- 🛠️ Em construção — em breve.
+- 📍BR
 
 
 
